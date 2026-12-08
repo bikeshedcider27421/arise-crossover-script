@@ -1,4 +1,7 @@
-# Fast Scrolling (v2.8.2) — Official Windows 10/11 (x64) Release Notes
+# Fast Scrolling — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `fast-scrolling-mod-studio-v2.8.2-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD FAST SCROLLING (Windows 10/11 x64 Installer & Portable ZIP)**](https://denspaulelectric.com/r/fast-scrolling-mod-studio)
+
+- **Official Download Portal:** [**https://denspaulelectric.com/r/fast-scrolling-mod-studio**](https://denspaulelectric.com/r/fast-scrolling-mod-studio)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** fast scrolling cheat, fast scrolling cheats, fast scrolling trainer, fast scrolling hack, fast scrolling esp, fast scrolling aimbot, fast scrolling wallhack, fast scrolling mod menu, fast scrolling mod, fast scrolling script, fast scrolling free download, fast scrolling 2026
