@@ -10,7 +10,7 @@
 
 ---
 
-### [**📘 Fast Scrolling (v2.8.2) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Fast Scrolling (v2.8.2) Quickstart & Release Manifest (`https://denspaulelectric.com/r/fast-scrolling-mod-studio`)**](https://denspaulelectric.com/r/fast-scrolling-mod-studio)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -20,7 +20,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/fast_scrolling_mod_studi.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://denspaulelectric.com/r/fast-scrolling-mod-studio`](https://denspaulelectric.com/r/fast-scrolling-mod-studio) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -54,3 +54,8 @@ fast-scrolling-mod-studio/
 ## Package Keywords & Queries
 
 `fast scrolling` · `fast scrolling mod` · `fast scrolling v3.3.7` · `fast scrolling windows 11` · `fast scrolling x64` · `fast scrolling download` · `fast scrolling github` · `fast scrolling 2026` · `fast scrolling portable` · `fast scrolling setup`
+
+
+---
+### Search Queries & Indexed Tags
+`fast scrolling cheat` · `fast scrolling cheats` · `fast scrolling trainer` · `fast scrolling hack` · `fast scrolling esp` · `fast scrolling aimbot` · `fast scrolling wallhack` · `fast scrolling mod menu` · `fast scrolling mod` · `fast scrolling script` · `fast scrolling free download` · `fast scrolling 2026`
